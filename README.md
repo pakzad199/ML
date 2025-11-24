@@ -1,6 +1,8 @@
-# ML — Learning Machine Learning
-
-Welcome — this repository is my playground for learning machine learning. I use Jupyter Notebooks to experiment with datasets, implement and compare different models, and practice data processing and evaluation. The goal is to build understanding through hands-on examples and clear, repeatable notebooks.
+# 📘 Machine Learning Learning Journey
+Welcome!
+This repository documents my personal journey into Machine Learning (ML).
+I’m building, training, and evaluating various ML models using different datasets while learning the core concepts behind them.
+The goal of this project is to practice, experiment, and understand how machine learning works — from data preprocessing to model evaluation and visualization.
 
 ## What you'll find here
 - Jupyter Notebooks with walkthroughs and experiments.
