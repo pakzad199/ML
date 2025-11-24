@@ -19,17 +19,6 @@ Welcome — this repository is my playground for learning machine learning. I us
 - joblib / pickle (for model dump/load)
 - Jupyter Notebook / JupyterLab
 
-(Notes: I sometimes typed "dumpy" by mistake — the correct library name is `numpy`.)
-
-## Repository structure (example)
-- notebooks/                  — Jupyter notebooks (main content)
-- data/                       — datasets (small CSVs or links)
-- models/                     — serialized trained models (joblib / pickle)
-- requirements.txt            — Python dependencies
-- README.md                   — this file
-
-If a folder is missing, look in the repository root — notebooks may be at the repo root.
-
 ## Quick start
 
 1. Create and activate a virtual environment (recommended)
@@ -54,42 +43,6 @@ If a folder is missing, look in the repository root — notebooks may be at the 
    jupyter notebook
 
 4. Open the notebooks and run cells to reproduce experiments.
-
-## Example: train and save a simple classifier
-
-```python
-import numpy as np
-import pandas as pd
-from sklearn.datasets import load_iris
-from sklearn.model_selection import train_test_split
-from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import classification_report
-import joblib
-
-# Load data
-X, y = load_iris(return_X_y=True)
-
-# Split
-X_train, X_test, y_train, y_test = train_test_split(X, y, random_state=0)
-
-# Train
-clf = RandomForestClassifier(n_estimators=100, random_state=0)
-clf.fit(X_train, y_train)
-
-# Evaluate
-preds = clf.predict(X_test)
-print(classification_report(y_test, preds))
-
-# Save
-joblib.dump(clf, "models/rf_iris.joblib")
-```
-
-## Notebooks & experiments (examples)
-- 01-data-exploration.ipynb — pandas + EDA recipes
-- 02-classification-basics.ipynb — k-NN, logistic regression, decision trees
-- 03-ensembles-and-optimization.ipynb — random forests, gradient boosting, hyperparameter tuning
-- 04-dimensionality-reduction.ipynb — PCA, t-SNE visualizations
-- 05-model-persistence.ipynb — saving & loading models (joblib/pickle)
 
 (Notebook filenames may vary — check the repository to see the exact names.)
 
