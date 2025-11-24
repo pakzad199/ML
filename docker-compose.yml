@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  jupyter:
+    image: jupyter/base-notebook:latest
+    container_name: jupyter-notebook
+    restart: unless-stopped
+    ports:
+      - "8888:8888"           # Map host port 8888 to container port 8888
+    volumes:
+      - ./workspace:/home/jovyan/work  # Mount local 'workspace' folder for persistence
+    environment:
+      - JUPYTER_TOKEN=ds;vnjdsdefnjsadwqbhidibqhwdiqbwhd    # Set an access token for authentication
+      # OR you can disable auth for local dev (not recommended for public)
+      # - JUPYTER_ENABLE_LAB=yes       # Start in JupyterLab interface instead of classic notebook
+    command: start.sh jupyter lab --NotebookApp.token=${JUPYTER_TOKEN}
+
